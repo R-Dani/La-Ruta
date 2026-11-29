@@ -118,7 +118,8 @@ body {
     margin-bottom: -6px;
 }
 
-.config-panel input[type="time"] {
+.config-panel input[type="time"],
+.config-panel select {
     width: 100%;
     padding: 8px 10px;
     border: 1px solid #495057;
@@ -127,9 +128,11 @@ body {
     color: #ffffff;
     font-size: 0.95rem;
     color-scheme: dark;
+    cursor: pointer;
 }
 
-.config-panel input[type="time"]:focus {
+.config-panel input[type="time"]:focus,
+.config-panel select:focus {
     outline: 2px solid var(--color-primary);
     outline-offset: 1px;
     border-color: var(--color-primary);

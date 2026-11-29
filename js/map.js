@@ -114,7 +114,8 @@
 
         const hours = Number(match[1]);
         const minutes = Number(match[2]);
-        if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59) return null;
+        const isMidnightEnd = hours === 24 && minutes === 0;
+        if (!isMidnightEnd && (hours < 0 || hours > 23 || minutes < 0 || minutes > 59)) return null;
 
         const now = new Date();
         return new Date(now.getFullYear(), now.getMonth(), now.getDate(), hours, minutes, 0, 0).getTime();
