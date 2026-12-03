@@ -71,7 +71,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Clinica No 39" },
+            "properties": { "tipo": "parada", "nombre": "Clinica No 39", "icono": "assets/clinica39.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.6307893, 32.5441956]
@@ -79,7 +79,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Oxxo Bondad" },
+            "properties": { "tipo": "parada", "nombre": "Oxxo Bondad", "icono": "assets/bondad.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.6266062, 32.553312]
@@ -87,7 +87,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Juarez" },
+            "properties": { "tipo": "parada", "nombre": "Juarez", "icono": "assets/juarez.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.630833, 32.5570706]
@@ -95,7 +95,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Soriana" },
+            "properties": { "tipo": "parada", "nombre": "Soriana", "icono": "assets/soriana.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.632186, 32.5673912]
@@ -103,7 +103,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "CFE" },
+            "properties": { "tipo": "parada", "nombre": "CFE", "icono": "assets/cfe.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.6361854, 32.571322]
@@ -111,7 +111,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Plaza las Ventas" },
+            "properties": { "tipo": "parada", "nombre": "Plaza las Ventas", "icono": "assets/plaza_ventas.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.6247532, 32.5724063]
@@ -119,7 +119,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Walmart" },
+            "properties": { "tipo": "parada", "nombre": "Walmart", "icono": "assets/walmart.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.6166267, 32.5749527]
@@ -127,7 +127,7 @@ const datosRuta = {
         },
         {
             "type": "Feature",
-            "properties": { "tipo": "parada", "nombre": "Valle Verde" },
+            "properties": { "tipo": "parada", "nombre": "Valle Verde", "icono": "assets/valle_verde.svg" },
             "geometry": {
                 "type": "Point",
                 "coordinates": [-116.6003052, 32.5553413]

@@ -84,6 +84,9 @@ document.addEventListener('DOMContentLoaded', () => {
       .then((html) => {
         sidebarContainer.innerHTML = html;
         setupSidebarEvents();
+        if (typeof window.iniciarSimulacionHorario === 'function') {
+          window.iniciarSimulacionHorario({ panToTruck: false });
+        }
       })
       .catch((error) => {
         console.warn(
